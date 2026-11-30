@@ -1,5 +1,5 @@
 ## Interactive playground to explore PQ across different thresholds and matching strategies
-[koflerlab.github.io/Interactive-Panoptic-Quality](https://koflerlab.github.io/Interactive-Panoptic-Quality/?refs=0.25%2C0.389%2C0.092%3B0.533%2C0.583%2C0.117%3B0.783%2C0.361%2C0.075&preds=0.242%2C0.417%2C0.092%3B0.5%2C0.583%2C0.108%3B0.808%2C0.403%2C0.083&matcher=greedy&mode=scene&sap=0&autc=1&asq=0&arq=0)
+[koflerlab.github.io/Interactive-Panoptic-Quality](https://koflerlab.github.io/Interactive-Panoptic-Quality/?refs=0.238%2C0.401%2C0.092%3B0.731%2C0.421%2C0.117%3B0.485%2C0.416%2C0.075&preds=0.234%2C0.542%2C0.092%3B0.728%2C0.456%2C0.108%3B0.488%2C0.481%2C0.073&matcher=greedy&mode=scene&sap=0&autc=1&asq=0&arq=0)
 ![interactive playground](AUTC.png)
 
 ## Notebook demonstrating vertebral segmentation 
